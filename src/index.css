@@ -1,0 +1,38 @@
+@config "../tailwind.config.js";
+@import "tailwindcss";
+
+/* ✅ Global smooth scroll and overflow fix */
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden; /* horizontal scroll remove */
+}
+
+body {
+  @apply bg-white text-black dark:bg-black dark:text-white;
+}
+
+/* ✅ Gradient animation */
+@keyframes gradient-move {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+.animate-gradient {
+  background-size: 200% 100%;
+  animation: gradient-move 3s linear infinite;
+}
+
+/* ✅ Floating animation */
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+/* ✅ Slow spin animation */
+.animate-spin-slow {
+  animation: spin 12s linear infinite;
+}
